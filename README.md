@@ -30,4 +30,4 @@
 ## 📫 联系我
 
 - 博客：[zly-a2568.github.io](https://zly-a2568.github.io)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zly-a2568&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=zly-a2568&show_icons=true&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
